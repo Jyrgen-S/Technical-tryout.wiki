@@ -10,7 +10,7 @@ This is just some text for Heading No 2.
 
 ### Heading 3
 
-| col1 | col2 | col3 | 
+| col1 | col2 | co3 | 
 --- | --- | ---
 
 #### Heading 4
