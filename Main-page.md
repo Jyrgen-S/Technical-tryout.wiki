@@ -4,9 +4,13 @@
 
 Welcome to the Technical-tryout wiki! Here is a slap!
 
+<img src="Grey.jpg" />
+
 ## Heading 2
 
 Send an e-mail to the following addres - [jyrgen.strohm@gmail.com](mailto:jyrgen.strohm@gmail.com)
+
+
 
 ### Heading 3
 
