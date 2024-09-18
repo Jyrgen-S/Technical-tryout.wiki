@@ -14,9 +14,10 @@ Welcome to the Technical-tryout wiki! Here is a slap!
 
 ## Installation
 
-<a href="https://www.youtube.com/watch?v=dnDzQMXYsFo" target="_blank">
-  <img src="https://img.youtube.com/vi/dnDzQMXYsFo/0.jpg" alt="Watch the video" />
-</a>
+
+An introductional video 
+
+(https://img.youtube.com/vi/dnDzQMXYsFo/0.jpg)](https://www.youtube.com/watch?v=dnDzQMXYsFo)?
 
 
 
