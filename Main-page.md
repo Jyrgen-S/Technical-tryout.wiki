@@ -4,7 +4,7 @@
 
 Welcome to the Technical-tryout wiki! Here is a slap!
 
-<img src="Grey.jpg" />
+<img src="[Grey.jpg](https://raw.githubusercontent.com/Jyrgen-S/Technical-tryout/main/Grey.jpg)" />
 
 ## Heading 2
 
