@@ -6,12 +6,12 @@ Welcome to the Technical-tryout wiki! Here is a slap!
 
 ## Heading 2
 
-This is just some text for Heading No 2.
+Send an e-mail to the following addres - [jyrgen.strohm@gmail.com](mailto:jyrgen.strohm@gmail.com)
 
 ### Heading 3
 
 | col1 | col2 | col3 | 
---- | --- | -
+--- | --- | ---
 
 #### Heading 4
 
