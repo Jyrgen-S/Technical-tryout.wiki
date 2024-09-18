@@ -17,7 +17,10 @@ Welcome to the Technical-tryout wiki! Here is a slap!
 
 An introductional video 
 
-(https://img.youtube.com/vi/dnDzQMXYsFo/0.jpg)](https://www.youtube.com/watch?v=dnDzQMXYsFo)?
+<a href="https://www.youtube.com/watch?v=dnDzQMXYsFo">
+  <img src="https://img.youtube.com/vi/dnDzQMXYsFo/0.jpg" alt="Watch the video" />
+</a>
+
 
 
 
