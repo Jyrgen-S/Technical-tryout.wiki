@@ -14,7 +14,10 @@ Welcome to the Technical-tryout wiki! Here is a slap!
 
 ## Installation
 
-[![Watch the video](https://img.youtube.com/vi/dnDzQMXYsFo/0.jpg)](https://www.youtube.com/watch?v=dnDzQMXYsFo)
+<a href="https://www.youtube.com/watch?v=dnDzQMXYsFo" target="_blank">
+  <img src="https://img.youtube.com/vi/dnDzQMXYsFo/0.jpg" alt="Watch the video" />
+</a>
+
 
 
 Send an e-mail to the following addres - [jyrgen.strohm@gmail.com](mailto:jyrgen.strohm@gmail.com)
