@@ -1,23 +1,23 @@
 <img src="https://tagsportsgear.com/media/catalog/product/cache/e9693a852ab06dac4ccae984c76ac7fe/t/m/tmr910_yellow_1_1_1_1.jpg" alt="A Game of Tennis" width="200px"/>
 
-# nknlkmkp pojpjkjklj; j;lkl
+# Introduction
 
 Welcome to the Technical-tryout wiki! Here is a slap!
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Technical-tryout/main/Grey.jpg" alt="Me, the author" width="150px" />
 
-## Heading 2
+## Installation
 
 Send an e-mail to the following addres - [jyrgen.strohm@gmail.com](mailto:jyrgen.strohm@gmail.com)
 
 
 
-### Heading 3
+### The Essentials
 
 | col1 | col2 | col3 | 
 --- | --- | ---
 
-#### Heading 4
+#### Revision
 
 | **Information type** | **Description** |
  --- | ---
