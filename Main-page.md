@@ -14,7 +14,10 @@ Welcome to the Technical-tryout wiki! Here is a slap!
 
 ## Installation
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/dnDzQMXYsFo?si=0OGTplUNXuGbwb1k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div align="left">
+<a href="https://www.youtube.com/embed/dnDzQMXYsFo?si=0OGTplUNXuGbwb1k">
+</a>
+</div>
 
 Send an e-mail to the following addres - [jyrgen.strohm@gmail.com](mailto:jyrgen.strohm@gmail.com)
 
