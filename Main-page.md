@@ -1,4 +1,4 @@
-![A Game of Tennis](https://tagsportsgear.com/media/catalog/product/cache/e9693a852ab06dac4ccae984c76ac7fe/t/m/tmr910_yellow_1_1_1_1.jpg | width=100)
+![A Game of Tennis](https://tagsportsgear.com/media/catalog/product/cache/e9693a852ab06dac4ccae984c76ac7fe/t/m/tmr910_yellow_1_1_1_1.jpg | width="100")
 
 # Heading 1
 
