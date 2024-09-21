@@ -1,4 +1,4 @@
-> **Disclaimer**: This documentation has been created as part of Jürgen Strohm's portfolio and is not officially endorsed by, nor is Jürgen Strohm affiliated with, Foobar2000. The content of this documentation is copyrighted and intended for illustrative purposes only. It applies to Foobar2000 version ... . The information provided may be inaccurate or outdated as of October 1, 2024.
+> **Disclaimer**: This documentation has been created as part of Jürgen Strohm's portfolio and is not officially endorsed by, nor is Jürgen Strohm affiliated with, foobar2000. The content of this documentation is copyrighted and intended for illustrative purposes only. It applies to foobar2000 version 2.1.6. The information provided may be inaccurate or outdated as of October 1, 2024.
 
 Read time: ...
 
@@ -16,16 +16,14 @@ Foobar2000 is an advanced freeware audio player that makes it easy to manage and
 
 ## Prerequisites
 
-Foobar2000 will run on the following operating systems:
- 
-* Windows XP – SP2 or newer
-* Windows Server 2003, 2008 or 2012
-* Windows Vista
-* Windows 7
-* Windows 8
-* Windows 8.1
-* Windows 10
-* Windows 11
+###System requirements (Intel/AMD or compatible)
+**Operating System** 
+Windows 7 or newer.
+
+**Hardware**
+A x86 (AMD, Intel or compatible) processor with SSE2 instruction set. Any PC made within the last 15 years should be OK.
+
+For older PCs, check foobar2000 v1.5 series
 
 
 
