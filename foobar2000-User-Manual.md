@@ -17,7 +17,7 @@ Foobar2000 is an advanced freeware audio player that makes it easy to manage and
 ## Prerequisites
 
 ### System requirements (Intel/AMD or compatible)
-**Operating System** 
+**Operating System**  
 Windows 7 or newer.
 
 **Hardware**
