@@ -16,14 +16,13 @@ Foobar2000 is an advanced freeware audio player that makes it easy to manage and
 
 ## Prerequisites
 
-### System requirements (Intel/AMD or compatible)
 **Operating System**  
 Windows 7 or newer.
 
-**Hardware**
-A x86 (AMD, Intel or compatible) processor with SSE2 instruction set. Any PC made within the last 15 years should be OK.
-
-For older PCs, check foobar2000 v1.5 series
+**Hardware**  
+A x86 (AMD, Intel or compatible) processor with SSE2 instruction set. Any PC made within the last 15 years.  
+  
+For older PCs, check foobar2000 v1.5 series.
 
 
 
