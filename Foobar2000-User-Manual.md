@@ -31,6 +31,10 @@ Foobar2000 will run on the following operating systems:
 
 ## Installation guide
 
+You can install Foobar2000 by performing the following steps:
+1.	Download the latest version of Foobar2000 from its official site. Save the installation file (.exe) and activate it by clicking on it. Click Next > to continue.
+
+
 
 ## Appearance
 
