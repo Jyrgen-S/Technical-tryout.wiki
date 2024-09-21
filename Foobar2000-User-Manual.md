@@ -1,1 +1,1 @@
-_Disclaimer: This documentation is provided as-is and is not officially endorsed by Foobar2000. Use the software at your own risk._
+> **Disclaimer**: This documentation is provided as-is and is not officially endorsed by Foobar2000. Use the software at your own risk.
