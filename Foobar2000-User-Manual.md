@@ -12,7 +12,20 @@ Read time: ...
 
 ## Overview
 
+Foobar2000 is an advanced freeware audio player that makes it easy to manage and play audio files on your computer or mobile. Its supported audio formats are MP3, MP4, AAC, CD Audio, WMA, Vorbis, Opus, FLAC, WavPack, WAV, AIFF, Musepack, Speex, AU, SND.
+
 ## Prerequisites
+
+Foobar2000 will run on the following operating systems:
+ 
+•	Windows XP – SP2 or newer
+•	Windows Server 2003, 2008 or 2012
+•	Windows Vista
+•	Windows 7
+•	Windows 8
+•	Windows 8.1
+•	Windows 10
+
 
 
 ## Installation guide
