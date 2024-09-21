@@ -4,12 +4,15 @@ Read time: ...
 
 # Table of Contents
 1. [Overview](#Overview)
-2. [Installation Guide](#Installation-Guide)
-3. [Appearance](#Appearance)
-4. [Main Features](#Main-Features)
+2. [Prerequisites](#Prerequisites)
+3. [Installation Guide](#Installation-Guide)
+4. [Appearance](#Appearance)
+5. [Main Features](#Main-Features)
+
 
 ## Overview
 
+## Prerequisites
 
 
 ## Installation guide
